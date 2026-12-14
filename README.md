@@ -21,8 +21,6 @@ I build web apps with Python and Flask, ship them myself and make games on Roblo
 
 **[fanslinkr.solutions](https://fanslinkr.solutions)** is the company network behind my projects. It includes [FansLinkr](https://fanslinkr.pro), a link monetization platform for creators who share downloads like modpacks.
 
-**ScaleGame Studios** is my Roblox studio. Tycoon, survival and PvP games written in Luau.
-
 ### Tech I use
 
 <p>
