@@ -8,7 +8,8 @@ I build web apps with Python and Flask, ship them myself and make games on Roblo
 <p align="center">
   <a href="https://vidlify.to"><img src="https://img.shields.io/badge/Vidlify-vidlify.to-f97316?style=for-the-badge" alt="Vidlify"></a>
   <a href="https://yukrix.com"><img src="https://img.shields.io/badge/Website-yukrix.com-111827?style=for-the-badge" alt="Website"></a>
-  <a href="https://www.youtube.com/@scalethewin"><img src="https://img.shields.io/badge/YouTube-scalethewin-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://medium.com/@Jason-Fritz"><img src="https://img.shields.io/badge/Medium-Jason--Fritz-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://www.indiehackers.com/vidlify"><img src="https://img.shields.io/badge/Indie%20Hackers-vidlify-0e2439?style=for-the-badge&logo=indiehackers&logoColor=white" alt="Indie Hackers"></a>
   <a href="https://stackoverflow.com/users/23653790/jason-f"><img src="https://img.shields.io/badge/Stack%20Overflow-jason--f-f48024?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
 </p>
 
